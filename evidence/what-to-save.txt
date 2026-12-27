@@ -1,0 +1,24 @@
+Реальные скриншоты после локального запуска:
+1. go test -v ./...
+2. minikube status
+3. minikube image ls
+4. kubectl get pods -o wide
+5. kubectl get svc,ingress
+6. kubectl get hpa перед нагрузкой
+7. Prometheus /targets
+8. Grafana: RPS
+9. Grafana: Latency
+10. Grafana: Anomalies
+11. Locust 500 RPS
+12. Locust 1000 RPS
+13. kubectl get hpa во время нагрузки
+14. kubectl top pods
+15. Alertmanager (при срабатывании алерта)
+16. pprof top и Redis INFO memory
+
+kubectl get pods -o wide > evidence/pods.txt
+kubectl get hpa > evidence/hpa-before.txt
+kubectl get hpa -w > evidence/hpa-watch.txt (остановить после теста)
+kubectl logs -l app=go-service --prefix > evidence/service.log
+kubectl logs deploy/prometheus > evidence/prometheus.log
+kubectl exec deploy/redis -- redis-cli INFO memory > evidence/redis-memory.txt

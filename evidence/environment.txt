@@ -1,0 +1,5 @@
+Go: Unknown option: version
+docker not installed
+kubectl not installed
+minikube not installed
+helm not installed

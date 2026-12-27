@@ -1,0 +1,3 @@
+Python reference calculation (not Go runtime)
+TP=40 TN=960 FP=0 FN=0
+accuracy=100.00%, FPR=0.00%, prediction=100.00%

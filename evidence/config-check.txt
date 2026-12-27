@@ -1,0 +1,8 @@
+k8s/app.yaml: 5 YAML objects, parsed OK
+k8s/grafana.yaml: 4 YAML objects, parsed OK
+k8s/monitoring.yaml: 9 YAML objects, parsed OK
+k8s/redis.yaml: 2 YAML objects, parsed OK
+load/check.py: Python syntax OK
+load/cache_test.py: Python syntax OK
+load/locustfile.py: Python syntax OK
+This is a syntax check, not Kubernetes API validation.
